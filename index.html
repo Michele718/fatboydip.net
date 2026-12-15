@@ -48,10 +48,10 @@ footer{padding:42px 0 60px;border-top:1px solid rgba(255,255,255,.1);color:var(-
 <a class="social" href="https://www.tiktok.com/@fatboydip" target="_blank" rel="noopener"><div class="icon">🎵</div><h3>TikTok</h3><p>@fatboydip</p></a>
 </div></section>
 </main>
-<footer class="wrap"><span>© <span id="year"></span> Fatboydip — Morgan Hyman. All rights reserved.</span><span>Instagram @fatboydippppp · YouTube @fatboygucci · Twitch fatboydip</span></footer>
+<footer class="wrap"><span>© <span id="year"></span> Fatboydip — Morgan Hyman. All rights reserved.</span><span>Instagram @fatboydippppp · YouTube @fatboygucci · Twitch fatboydip</span><span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="sms-disclosure.html">SMS Disclosure</a></span></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 fetch('https://decapi.me/twitch/uptime/fatboydip').then(r=>r.text()).then(t=>{const live=!t.toLowerCase().includes('offline');document.getElementById('live-dot').classList.toggle('is-live',live);document.getElementById('live-text').textContent=live?'LIVE NOW ON TWITCH':'OFFLINE — TOP VIDEOS BELOW';document.getElementById('status-title').textContent=live?'Fatboydip is live now':'Fatboydip is offline right now';document.getElementById('status-copy').textContent=live?t:'The stream is offline. Watch the most-viewed YouTube videos above and follow @fatboydippppp on Instagram for go-live updates.';}).catch(()=>{document.getElementById('live-text').textContent='WATCH ON TWITCH';});
 </script>
-</body>
-</html>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b208f2e6516820da5e5c662"></script></body>
+</body></html>
